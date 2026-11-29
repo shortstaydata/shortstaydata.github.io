@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report a Listing or Request a City | Short Stay Data</title>
+<meta name="description" content="Report a short-term rental listing that may have no City registration, or request a data report for a city we don't cover yet.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="canonical" href="https://shortstaydata.com/report.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Short Stay Data">
+<meta property="og:title" content="Report a Listing or Request a City | Short Stay Data">
+<meta property="og:description" content="Report a short-term rental listing that may have no City registration, or request a data report for a city we don't cover yet.">
+<meta property="og:url" content="https://shortstaydata.com/report.html">
+<meta property="og:image" content="https://shortstaydata.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Short Stay Data: short-term rentals with no active or matching city registration.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Report a Listing or Request a City | Short Stay Data">
+<meta name="twitter:description" content="Report a short-term rental listing that may have no City registration, or request a data report for a city we don't cover yet.">
+<meta name="twitter:image" content="https://shortstaydata.com/og.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+#report,#request{scroll-margin-top:80px}
+.pub-form input,.pub-form textarea,.pub-form button{scroll-margin-top:80px}
+.pub-form input::placeholder,.pub-form textarea::placeholder{color:var(--muted);opacity:1}
+.jump{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 8px}
+.pub-form{max-width:640px}
+.pub-form .row{margin:0 0 16px}
+.pub-form label{display:block;font-weight:650;font-size:15px;margin:0 0 6px;color:var(--ink)}
+.pub-form .hint{display:block;font-weight:400;color:var(--muted);font-size:13.5px;margin:4px 0 0;line-height:1.45}
+.pub-form .req{color:var(--muted);font-weight:500;font-size:13px}
+.pub-form input[type=text],.pub-form input[type=url],.pub-form input[type=email],.pub-form textarea{
+  width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;
+  border:1px solid #c9d2de;border-radius:8px;padding:12px 14px;line-height:1.4
+}
+.pub-form textarea{min-height:120px;resize:vertical}
+.pub-form input:focus,.pub-form textarea:focus{outline:3px solid #cfe0fb;outline-offset:1px;border-color:var(--accent)}
+.pub-form button.btn{appearance:none;font:inherit;cursor:pointer;border:1px solid transparent;min-height:44px}
+.pub-form button.btn:disabled{opacity:.65;cursor:wait}
+.hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.form-status{margin:14px 0 0;padding:12px 14px;border-radius:8px;font-size:15px;line-height:1.45;display:none}
+.form-status.show{display:block}
+.form-status.ok{background:#e7f5ee;border:1px solid #b7e0c8;color:var(--ok)}
+.form-status.err{background:#fdecea;border:1px solid #f3c4c0;color:var(--flag)}
+.priv{color:var(--muted);font-size:14.5px;margin:18px 0 0;max-width:64ch;line-height:1.5}
+@media (max-width:600px){#report,#request{scroll-margin-top:16px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Short Stay Data home">
+      <span class="mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.2 8 3l6 5.2V14H2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M5.6 10.4 7.3 12l3.2-3.4" fill="none" stroke="#8fb3ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      Short Stay Data
+    </a>
+    <nav aria-label="Primary"><ul><li><a href="/">Home</a></li><li class="has-menu"><a class="menu-link" href="cities.html" aria-haspopup="true" aria-expanded="false">City maps<span class="caret" aria-hidden="true"></span></a><ul class="submenu" aria-label="City maps"><li><a href="la-map.html">Los Angeles</a></li><li><a href="austin-map.html">Austin</a></li><li><a href="chicago-map.html">Chicago</a></li><li><a href="nashville-map.html">Nashville</a></li><li><a href="new-orleans-map.html">New Orleans</a></li><li><a href="washington-dc-map.html">Washington, DC</a></li><li><a href="san-diego-map.html">San Diego</a></li><li class="all"><a href="cities.html">All city maps</a></li></ul></li><li><a href="sample-report.html">Example report</a></li><li><a href="unlock.html">Unlock and Monitoring</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero"><div class="wrap">
+  <p class="eyebrow">Report or request</p>
+  <h1>Report a listing or request a city.</h1>
+  <p class="lede">If you see a short-term rental that may have no active City registration, or you want a data report for a city we don't cover yet, you can tell us here.</p>
+  <div class="jump">
+    <a class="btn btn-primary" href="#report">Report a listing</a>
+    <a class="btn btn-ghost" href="#request">Request a city</a>
+  </div>
+</div></section>
+
+<section id="report" style="padding-top:24px"><div class="wrap">
+  <h2>Report a listing</h2>
+  <p class="intro">Paste the listing URL and the city. If you like, tell us what made you think it has no City registration. We use reports to decide what to check. We do not forward reports to the City.</p>
+  <form class="pub-form" id="form-listing" action="mailto:contact@shortstaydata.com" method="post" novalidate>
+    <div class="row">
+      <label for="listing-url">Listing URL <span class="req">(required)</span></label>
+      <input type="url" id="listing-url" name="url" required autocomplete="url" inputmode="url" maxlength="500" placeholder="https://www.airbnb.com/rooms/...">
+      <span class="hint">An Airbnb, Vrbo, or other short-term rental listing link.</span>
+    </div>
+    <div class="row">
+      <label for="listing-city">City <span class="req">(required)</span></label>
+      <input type="text" id="listing-city" name="city" required autocomplete="address-level2" maxlength="80" placeholder="e.g. San Diego">
+    </div>
+    <div class="row">
+      <label for="listing-reason">What makes you think it has no City registration? <span class="req">(optional)</span></label>
+      <textarea id="listing-reason" name="reason" maxlength="2000" rows="4" placeholder="For example, the listing shows no registration or license number."></textarea>
+    </div>
+    <div class="row">
+      <label for="listing-email">Email for follow-up <span class="req">(optional)</span></label>
+      <input type="email" id="listing-email" name="email" autocomplete="email" inputmode="email" maxlength="120">
+      <span class="hint">We'll only use this if we need to follow up. You can leave it blank.</span>
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="listing-website">Company website</label>
+      <input type="text" id="listing-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+    <button type="submit" class="btn btn-primary" id="listing-submit">Send report</button>
+    <div class="form-status" id="listing-status" role="status" aria-live="polite"></div>
+    <p class="priv">We don't publish names, hosts, or your details. Reports help us decide what to check; we can't respond to every one.</p>
+  </form>
+  <noscript><p class="note">To send this without JavaScript, email the listing URL and city to <a href="mailto:contact@shortstaydata.com?subject=Listing%20report">contact@shortstaydata.com</a>.</p></noscript>
+</div></section>
+
+<section class="alt" id="request"><div class="wrap">
+  <h2>Request a city</h2>
+  <p class="intro">Name the city you want us to cover and, if you like, how you'd use the data. We'll use requests to decide which markets to check next.</p>
+  <form class="pub-form" id="form-city" action="mailto:contact@shortstaydata.com" method="post" novalidate>
+    <div class="row">
+      <label for="city-name">City <span class="req">(required)</span></label>
+      <input type="text" id="city-name" name="city" required autocomplete="address-level2" maxlength="80" placeholder="e.g. Miami Beach">
+    </div>
+    <div class="row">
+      <label for="city-org">Organization <span class="req">(optional)</span></label>
+      <input type="text" id="city-org" name="organization" autocomplete="organization" maxlength="120">
+    </div>
+    <div class="row">
+      <label for="city-email">Email <span class="req">(required)</span></label>
+      <input type="email" id="city-email" name="email" required autocomplete="email" inputmode="email" maxlength="120">
+    </div>
+    <div class="row">
+      <label for="city-use">How you'd use the data <span class="req">(optional)</span></label>
+      <textarea id="city-use" name="use" maxlength="2000" rows="4" placeholder="For example, neighborhood research, reporting, or local policy work."></textarea>
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="city-website">Company website</label>
+      <input type="text" id="city-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+    <button type="submit" class="btn btn-primary" id="city-submit">Send request</button>
+    <div class="form-status" id="city-status" role="status" aria-live="polite"></div>
+    <p class="priv">We don't publish names, hosts, or your details. Reports help us decide what to check; we can't respond to every one.</p>
+  </form>
+  <noscript><p class="note">To send this without JavaScript, email the city and your contact email to <a href="mailto:contact@shortstaydata.com?subject=City%20request">contact@shortstaydata.com</a>.</p></noscript>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap f">
+    <div>
+      <p><strong style="color:var(--ink)">Short Stay Data</strong> · United States</p>
+      <p><a href="mailto:contact@shortstaydata.com">contact@shortstaydata.com</a> · <a href="tel:+13234844358">(323) 484-4358</a></p>
+      <p>© 2026 Short Stay Data · Last updated November 2026</p>
+      <!-- donate-foot:start -->
+      <p><a href="index.html#support">Donate</a> to support the research · <a href="report.html#report">Report a listing</a> · <a href="report.html#request">Request a city</a></p>
+      <!-- donate-foot:end -->
+    </div>
+    <div class="disc">
+      <p>Short Stay Data is an independent service. We are not affiliated with any government agency or booking platform, and we are not a law firm. Reports describe public information as of the dates shown and are not legal advice or legal determinations. A listing with no active or matching city registration may still be exempt, or registered under another name. We report what the records show. The city decides whether a rule was broken.</p>
+    </div>
+  </div>
+</footer><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4996022a4fdb411897345fcda2850cfd"}'></script><!-- End Cloudflare Web Analytics -->
+<script>/* city-nav */
+(function(){var d=document.documentElement;d.classList.add('js-nav');
+document.querySelectorAll('.nav .has-menu').forEach(function(li){var a=li.querySelector('.menu-link');
+var sm=li.querySelector('.submenu');
+function fit(){sm.style.left='';var r=sm.getBoundingClientRect();if(!r.width)return;var w=document.documentElement.clientWidth,dx=0;if(r.right>w-8)dx=w-8-r.right;if(r.left+dx<8)dx=8-r.left;if(dx)sm.style.left=(parseFloat(getComputedStyle(sm).left)+dx)+'px';}
+function set(o){li.classList.toggle('open',o);a.setAttribute('aria-expanded',o?'true':'false');if(o)fit();}
+var hover=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+a.addEventListener('click',function(e){if(hover||e.metaKey||e.ctrlKey)return;if(!li.classList.contains('open')){e.preventDefault();set(true);}});
+a.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();set(true);var f=li.querySelector('.submenu a');if(f)f.focus();}});
+if(hover){li.addEventListener('mouseenter',function(){set(true);});li.addEventListener('mouseleave',function(){set(false);});}
+li.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);a.focus();}});
+li.addEventListener('focusout',function(e){if(!li.contains(e.relatedTarget))set(false);});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});});})();
+</script>
+<script>
+(function(){
+  var ENDPOINT='https://ssd-delivery.ssd-reports.workers.dev/api/submit';
+  function show(el, kind, msg){
+    el.className='form-status show '+(kind==='ok'?'ok':'err');
+    el.textContent=msg;
+  }
+  function val(form, name){ var el=form.elements[name]; return el ? String(el.value||'').trim() : ''; }
+  function validEmail(s){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s) && s.length<=120; }
+  function validUrl(s){
+    if(!s || s.length>500) return false;
+    try{ var u=new URL(s); }catch(e){ return false; }
+    return (u.protocol==='http:'||u.protocol==='https:') && u.hostname.indexOf('.')!==-1;
+  }
+  function bind(form, kind, btn, status, required){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(val(form,'website')){ show(status,'ok', kind==='listing' ? 'Thanks. We received your report and will use it to decide what to check.' : 'Thanks. We received your city request.'); form.reset(); return; }
+      var payload={kind:kind, city:val(form,'city'), website:val(form,'website')};
+      if(kind==='listing'){
+        payload.url=val(form,'url'); payload.reason=val(form,'reason'); payload.email=val(form,'email');
+        if(!payload.url){ show(status,'err','Please add a listing URL.'); form.elements.url.focus(); return; }
+        if(!validUrl(payload.url)){ show(status,'err','Please enter a full http or https listing link.'); form.elements.url.focus(); return; }
+        if(!payload.city){ show(status,'err','Please add the city.'); form.elements.city.focus(); return; }
+        if(payload.email && !validEmail(payload.email)){ show(status,'err','Please enter a valid email, or leave it blank.'); form.elements.email.focus(); return; }
+      }else{
+        payload.organization=val(form,'organization'); payload.email=val(form,'email'); payload.use=val(form,'use');
+        if(!payload.city){ show(status,'err','Please add the city.'); form.elements.city.focus(); return; }
+        if(!payload.email){ show(status,'err','Please add an email so we can follow up.'); form.elements.email.focus(); return; }
+        if(!validEmail(payload.email)){ show(status,'err','Please enter a valid email.'); form.elements.email.focus(); return; }
+      }
+      btn.disabled=true;
+      show(status,'ok','Sending…');
+      fetch(ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)})
+        .then(function(r){ return r.json().then(function(j){ return {ok:r.ok&&j&&j.ok, status:r.status, json:j}; }).catch(function(){ return {ok:false,status:r.status,json:null}; }); })
+        .then(function(res){
+          if(res.ok){
+            show(status,'ok', kind==='listing' ? 'Thanks. We received your report and will use it to decide what to check.' : 'Thanks. We received your city request.');
+            form.reset();
+          }else if(res.status===429){
+            show(status,'err','Please wait a bit before sending another report.');
+          }else if(res.json && res.json.error){
+            show(status,'err', res.json.error);
+          }else{
+            show(status,'err','Something went wrong. Please try again, or email contact@shortstaydata.com.');
+          }
+        })
+        .catch(function(){
+          show(status,'err','Something went wrong. Please try again, or email contact@shortstaydata.com.');
+        })
+        .finally(function(){ btn.disabled=false; });
+    });
+  }
+  var fl=document.getElementById('form-listing');
+  var fc=document.getElementById('form-city');
+  if(fl) bind(fl,'listing',document.getElementById('listing-submit'),document.getElementById('listing-status'));
+  if(fc) bind(fc,'city',document.getElementById('city-submit'),document.getElementById('city-status'));
+})();
+</script>
+</body>
+</html>
