@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shortstaydata.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://shortstaydata.com/how-it-works.html</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://shortstaydata.com/cities.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://shortstaydata.com/la-map.html</loc>
@@ -43,5 +43,13 @@
   <url>
     <loc>https://shortstaydata.com/nashville-map.html</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://shortstaydata.com/new-orleans-map.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://shortstaydata.com/washington-dc-map.html</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
