@@ -90,3 +90,22 @@ footer a{color:var(--muted)}
 html:not(.js-nav) .nav .caret{display:none}
 @media (max-width:600px){.nav ul{gap:4px 13px}.nav .submenu{left:0;min-width:180px}.nav .submenu a{font-size:15px;padding:10px 12px}}
 @media (max-width:380px){.nav ul{gap:4px 10px}.nav ul a{font-size:13.5px}}
+
+/* Estimated revenue figures (patch_revenue.py) */
+.rev-figs{display:flex;flex-wrap:wrap;gap:14px 34px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.rev-fig{flex:1 1 220px;min-width:0}
+.rev-fig .rev-num{font-size:clamp(26px,4.2vw,34px);font-weight:800;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em;white-space:nowrap}
+.rev-fig .rev-num small{font-size:.5em;font-weight:650;color:var(--ink-2);letter-spacing:0}
+.rev-fig .rev-label{margin:6px 0 0;font-size:15px;font-weight:600;color:var(--ink);line-height:1.4}
+.rev-impact{margin:12px 0 0;font-size:15px;color:var(--ink);line-height:1.45;max-width:66ch}
+.rev-disc{margin:6px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.45;max-width:72ch}
+.rev-home{max-width:780px}
+.rev-home .rev-num{font-size:clamp(24px,3.6vw,25px)}
+.rev-method{max-width:860px;padding-left:20px;margin:18px 0 22px}
+.rev-method li{margin:0 0 10px;line-height:1.55}
+.rev-table{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.rev-table table.t{border:0;border-radius:0;min-width:900px}
+.rev-table td:last-child{white-space:nowrap}
+.rev-table th.num,.rev-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.rev-table th{line-height:1.25;vertical-align:bottom}
+/* rev css end */
