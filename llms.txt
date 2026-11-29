@@ -9,13 +9,15 @@ Contact: contact@shortstaydata.com · (323) 484-4358 · United States. Last upda
 - [Home](https://shortstaydata.com/): what the service does, who it is for, and a running count of listings found with no active or matching city registration.
 - [How it works](https://shortstaydata.com/how-it-works.html): matching listings to public registration records; standards; building-level checks; FAQ.
 - [Example report](https://shortstaydata.com/sample-report.html): a fictional example of a building report.
-- [City maps](https://shortstaydata.com/cities.html): hub of free city maps, with each city's current count (Los Angeles: 11,338, Austin: 4,038).
+- [City maps](https://shortstaydata.com/cities.html): hub of free city maps, with each city's current count (Los Angeles: 11,338, Austin: 4,038, Chicago: 962, Nashville: 1,494).
 - [Los Angeles map](https://shortstaydata.com/la-map.html): free ZIP-level map of live Los Angeles short-term rental listings with no active City registration found. No addresses, listing links, hosts or buildings.
 - [Austin map](https://shortstaydata.com/austin-map.html): free ZIP-level map of live Austin, Texas short-term rental listings with no active City license found, with neighborhood and council district tables. No addresses, listing links, hosts or buildings.
-- [Plans and prices](https://shortstaydata.com/unlock.html): paid listing-level data and alerts for Los Angeles and Austin. One ZIP code: $9.99 a month, or $19.99 one time. One city: $49 a month, or $119 one time. All Cities: $99 a month, or $249 one time. One-time plans give 3 months of access and do not renew.
+- [Chicago map](https://shortstaydata.com/chicago-map.html): free ZIP-level map of live Chicago short-term rental listings with no active City registration found, with community area and ward tables. No addresses, listing links, hosts or buildings.
+- [Nashville map](https://shortstaydata.com/nashville-map.html): free ZIP-level map of live Nashville short-term rental listings with no active City permit found (permits matched by the number shown, or else by an unused issued permit near the listing, each permit counted once), with council district tables. No addresses, listing links, hosts or buildings.
+- [Plans and prices](https://shortstaydata.com/unlock.html): paid listing-level data and alerts for Los Angeles, Austin, Chicago and Nashville. One ZIP code: $9.99 a month, or $19.99 one time. One city: $49 a month, or $119 one time. All Cities: $99 a month, or $249 one time. One-time plans give 3 months of access and do not renew.
 - [Terms of use](https://shortstaydata.com/terms.html)
 - [Contact](https://shortstaydata.com/contact.html): how to request a free one-listing sample or a quote. Pricing is quoted by city and scope.
 
 ## Sources
 
-City of Los Angeles Home-Sharing public records; City of Austin "Short Term Rental Locations" open data (active licenses). Reports cite the relevant city's public registration records and the date they were checked.
+City of Los Angeles Home-Sharing public records; City of Austin "Short Term Rental Locations" open data (active licenses); City of Chicago Data Portal shared housing registrations and Prohibited Buildings List; Metro Nashville Residential Short Term Rental Permits (issued permits). Reports cite the relevant city's public registration records and the date they were checked.
