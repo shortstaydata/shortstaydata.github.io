@@ -91,6 +91,7 @@ footer a{color:var(--muted)}
 html:not(.js-nav) .nav .caret{display:none}
 @media (max-width:600px){.nav ul{gap:4px 13px}.nav .submenu{left:0;min-width:180px}.nav .submenu a{font-size:15px;padding:10px 12px}}
 @media (max-width:380px){.nav ul{gap:4px 10px}.nav ul a{font-size:13.5px}}
+
 /* Estimated revenue figures (patch_revenue.py) */
 .rev-figs{display:flex;flex-wrap:wrap;gap:14px 34px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
 .rev-fig{flex:1 1 220px;min-width:0}
