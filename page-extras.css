@@ -136,3 +136,22 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 .city-counter .cc-num{font-size:clamp(46px,8vw,72px);font-weight:800;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .city-counter .cc-label{margin:8px 0 0;font-size:1.12rem;font-weight:650;color:var(--ink)}
 .city-counter .cc-sub{margin:6px 0 0;font-size:14.5px;color:var(--ink-2)}
+
+/* Monthly | One-time pricing switch */
+.plan-switch{display:inline-flex;gap:4px;padding:4px;margin:6px 0 22px;border:1px solid var(--line);border-radius:999px;background:#f3f6fa}
+.plan-switch[hidden]{display:none}
+.plan-switch button{appearance:none;border:0;background:transparent;font:inherit;font-weight:650;font-size:15px;color:var(--ink-2);padding:10px 24px;border-radius:999px;cursor:pointer;min-height:44px}
+.plan-switch button[aria-checked="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,27,45,.18)}
+.plan-switch button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.plan-cards .card{display:flex;flex-direction:column;min-width:0}
+.plan-cards .ctas{flex-wrap:wrap}
+.plan-cards .pv{display:flex;flex-direction:column;flex:1}
+.plan-cards .pv+.pv{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.plan-cards .pv-label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.plan-cards .pv-name{font-weight:650;color:var(--ink);margin:2px 0 0}
+.plan-cards .pv ul{margin:0 0 16px}
+.plan-cards .pv .ctas{margin-top:auto}
+.plan-toggle.js .pv-label{display:none}
+.plan-toggle.js .pv+.pv{margin-top:0;padding-top:0;border-top:0}
+.plan-toggle.js[data-plan="monthly"] .pv[data-plan="once"],.plan-toggle.js[data-plan="once"] .pv[data-plan="monthly"]{display:none}
+@media (max-width:600px){.plan-cards{grid-template-columns:minmax(0,1fr)}.plan-switch{display:flex;width:100%}.plan-switch[hidden]{display:none}.plan-switch button{flex:1;padding:10px 8px}}

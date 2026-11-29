@@ -11,7 +11,7 @@ Contact: contact@shortstaydata.com · (323) 484-4358 · United States. Last upda
 - [Example report](https://shortstaydata.com/sample-report.html): a fictional example of a building report.
 - [Los Angeles map](https://shortstaydata.com/la-map.html): free ZIP-level map of live Los Angeles short-term rental listings with no active City registration found. No addresses, listing links, hosts or buildings.
 - [Austin map](https://shortstaydata.com/austin-map.html): free ZIP-level map of live Austin, Texas short-term rental listings with no active City license found, with neighborhood and council district tables. No addresses, listing links, hosts or buildings.
-- [Unlock and alerts](https://shortstaydata.com/unlock.html): paid listing-level data and alerts.
+- [Plans and prices](https://shortstaydata.com/unlock.html): paid listing-level data and alerts for Los Angeles and Austin. One ZIP code: $9.99 a month, or $19.99 one time. One city: $49 a month, or $119 one time. All Cities: $99 a month, or $249 one time. One-time plans give 3 months of access and do not renew.
 - [Terms of use](https://shortstaydata.com/terms.html)
 - [Contact](https://shortstaydata.com/contact.html): how to request a free one-listing sample or a quote. Pricing is quoted by city and scope.
 

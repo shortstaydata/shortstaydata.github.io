@@ -10,11 +10,11 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="page-extras.css">
 
-<title>Unlock Los Angeles and Austin Listing Data and ZIP Alerts | Short Stay Data</title>
-<meta name="description" content="Unlock listing-level Los Angeles and Austin short-term rental data with no active City registration found, or get ZIP, city or all-cities alerts. City unlock $79. ZIP alerts $9.99 a month.">
+<title>Los Angeles and Austin Listing Data and Alerts: Plans | Short Stay Data</title>
+<meta name="description" content="Listing-level Los Angeles and Austin short-term rental data with no active City registration or license found, plus ZIP, city and all-cities alerts. ZIP $9.99 a month or $19.99 one time; one city $49 a month or $119 one time; All Cities $99 a month or $249 one time. One-time plans give 3 months of access.">
 <link rel="canonical" href="https://shortstaydata.com/unlock.html">
-<meta property="og:title" content="Unlock Los Angeles and Austin Listing Data and ZIP Alerts | Short Stay Data">
-<meta property="og:description" content="Unlock listing-level Los Angeles and Austin short-term rental data with no active City registration found, or get ZIP, city or all-cities alerts. City unlock $79. ZIP alerts $9.99 a month.">
+<meta property="og:title" content="Los Angeles and Austin Listing Data and Alerts: Plans | Short Stay Data">
+<meta property="og:description" content="Listing-level Los Angeles and Austin short-term rental data with no active City registration or license found, plus ZIP, city and all-cities alerts. ZIP $9.99 a month or $19.99 one time; one city $49 a month or $119 one time; All Cities $99 a month or $249 one time. One-time plans give 3 months of access.">
 <meta property="og:url" content="https://shortstaydata.com/unlock.html">
 <meta property="og:image" content="https://shortstaydata.com/og.png">
 </head>
@@ -36,86 +36,103 @@
   <p class="lede">The public map shows counts, shares, and trends, with no addresses or listing links. Paid plans open the listing-level data, keep it current, or email you when a new listing with no active City registration found appears.</p>
 </div></section>
 
-<section style="padding-top:8px"><div class="wrap">
-  <p class="eyebrow">One city</p>
-  <h2>Unlock one city, or watch a ZIP or a whole city.</h2>
-  <p class="intro">A city unlock is a one-time purchase of that city's current listing-level data, with 30 days of updates. Alerts are a separate monthly subscription for one ZIP code or every ZIP in one city.</p>
-  <div class="price-grid three">
-    <div class="card">
-      <span class="tag">One city</span>
-      <h3>City unlock</h3>
-      <div class="price">$79 <small>one time</small></div>
-      <p class="period">Includes 30 days of updates. Los Angeles and Austin are available now.</p>
-      <ul>
-        <li>Full current listing data for one city, including listing links and registration status</li>
-        <li>CSV download of the current file</li>
-        <li>Updates to that city's file for 30 days after purchase</li>
-        <li>Useful for advocacy groups, reporters, or consultants who need one market</li>
-      </ul>
-      <div class="ctas" style="margin-top:0"><a class="btn btn-ghost" href="https://buy.stripe.com/eVq6oJ8cHeFN1Bf8WN6g800" rel="noopener">Unlock Los Angeles</a><a class="btn btn-ghost" href="https://buy.stripe.com/5kQ8wR3Wr8hpcfT5KB6g805" rel="noopener">Unlock Austin</a></div>
-    </div>
+<!-- plans:start -->
+<section style="padding-top:8px" id="all-cities"><div class="wrap">
+  <p class="eyebrow">Plans</p>
+  <h2>Get the full listing file once, or subscribe for ongoing alerts.</h2>
+  <p class="intro">Pick a ZIP code, one city (Los Angeles or Austin), or every city we cover. Switch between monthly subscriptions and one-time payments for 3 months of access.</p>
+<div class="plan-toggle" data-plan-toggle data-plan="monthly" id="plans-unlock">
+  <div class="plan-switch" role="radiogroup" aria-label="Show monthly or one-time prices" hidden>
+    <button type="button" role="radio" data-value="monthly" aria-checked="true">Monthly</button>
+    <button type="button" role="radio" data-value="once" aria-checked="false" tabindex="-1">One-time</button>
+  </div>
+  <div class="price-grid three plan-cards" aria-live="polite">
     <div class="card">
       <span class="tag">Per ZIP code</span>
-      <h3>ZIP alerts</h3>
-      <div class="price">$9.99 <small>a month</small></div>
-      <p class="period">Per ZIP code. You enter your ZIP at checkout.</p>
-      <ul>
-        <li>Email when a new listing with no active City registration found appears in that ZIP</li>
-        <li>The alert includes the listing-level detail, sent privately to the subscriber</li>
-        <li>Cancel any time</li>
-      </ul>
-      <a class="btn btn-ghost" href="https://buy.stripe.com/00w28tcsX9ltgw94Gx6g801" rel="noopener">Start ZIP alerts</a>
+      <h3>One ZIP code</h3>
+      <div class="pv" data-plan="monthly">
+        <p class="pv-label">Monthly</p>
+        <p class="pv-name">ZIP alerts</p>
+        <div class="price">$9.99 <small>a month</small></div>
+        <p class="period">Enter your ZIP at checkout. Cancel any time.</p>
+        <ul>
+          <li>Email when a new listing with no active City registration or license found appears in that ZIP</li>
+          <li>The alert includes the listing-level detail, sent privately to you</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-ghost" href="https://buy.stripe.com/00w28tcsX9ltgw94Gx6g801" rel="noopener">Start ZIP alerts</a></div>
+      </div>
+      <div class="pv" data-plan="once">
+        <p class="pv-label">One-time</p>
+        <p class="pv-name">ZIP access: 3 months</p>
+        <div class="price">$19.99 <small>one time</small></div>
+        <p class="period">Access for 3 months, no auto-renew. Enter your ZIP at checkout.</p>
+        <ul>
+          <li>The current listing file for that ZIP, emailed within minutes</li>
+          <li>Refreshed files for that ZIP as we update our data, for 3 months</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-ghost" href="https://buy.stripe.com/cNi4gB1Oj7dlbbP8WN6g806" rel="noopener">Get ZIP access</a></div>
+      </div>
     </div>
     <div class="card">
       <span class="tag">Whole city</span>
-      <h3>City Watch</h3>
-      <div class="price">$49 <small>a month</small></div>
-      <p class="period">One city, every ZIP code: Los Angeles or Austin. Enter the city at checkout; if you leave it blank, we use Los Angeles.</p>
-      <ul>
-        <li>The same alerts as ZIP alerts, for every ZIP code in the city</li>
-        <li>One subscription and one alert feed</li>
-        <li>Meant for hotel groups and associations that want a whole city watched</li>
-        <li>Cancel any time</li>
-      </ul>
-      <a class="btn btn-ghost" href="https://buy.stripe.com/aFa5kFakPcxFdjX1ul6g802" rel="noopener">Start City Watch</a>
+      <h3>One city</h3>
+      <div class="pv" data-plan="monthly">
+        <p class="pv-label">Monthly</p>
+        <p class="pv-name">City Watch: ongoing alerts</p>
+        <div class="price">$49 <small>a month</small></div>
+        <p class="period">Los Angeles or Austin, every ZIP code. Enter the city at checkout; if you leave it blank, we use Los Angeles.</p>
+        <ul>
+          <li>The same alerts as ZIP alerts, for every ZIP code in the city</li>
+          <li>Meant for hotel groups and associations that want a whole city watched</li>
+          <li>Cancel any time</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-primary" href="https://buy.stripe.com/aFa5kFakPcxFdjX1ul6g802" rel="noopener">Start City Watch</a></div>
+      </div>
+      <div class="pv" data-plan="once">
+        <p class="pv-label">One-time</p>
+        <p class="pv-name">City access: 3 months</p>
+        <div class="price">$119 <small>one time</small></div>
+        <p class="period">Access for 3 months, no auto-renew. Choose Los Angeles or Austin at checkout.</p>
+        <ul>
+          <li>Full current listing data, including listing links and registration or license status</li>
+          <li>CSV and Excel download</li>
+          <li>Refreshed files for that city as we update our data, for 3 months</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-primary" href="https://buy.stripe.com/5kQcN778D1T1eo1eh76g808" rel="noopener">Get City access</a></div>
+      </div>
+    </div>
+    <div class="card" id="all-cities-card">
+      <span class="tag">Every city we cover</span>
+      <h3>All Cities</h3>
+      <div class="pv" data-plan="monthly">
+        <p class="pv-label">Monthly</p>
+        <p class="pv-name">All Cities monthly</p>
+        <div class="price">$99 <small>a month</small></div>
+        <p class="period">Los Angeles and Austin now, plus new cities as they launch. Always current, plus alerts. Cancel any time.</p>
+        <ul>
+          <li>Listing-level data for every city we cover, kept current while you subscribe</li>
+          <li>Email alerts in every city we cover</li>
+          <li>New cities included as we add them</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-ghost" href="https://buy.stripe.com/00w4gBeB5gNV0xbc8Z6g803" rel="noopener">Start All Cities</a></div>
+      </div>
+      <div class="pv" data-plan="once">
+        <p class="pv-label">One-time</p>
+        <p class="pv-name">All Cities access: 3 months</p>
+        <div class="price">$249 <small>one time</small></div>
+        <p class="period">Access for 3 months, no auto-renew. Saves about $50 compared with 3 months of All Cities monthly.</p>
+        <ul>
+          <li>Everything in All Cities monthly, for 3 months</li>
+          <li>Los Angeles and Austin now, plus new cities as they launch</li>
+        </ul>
+        <div class="ctas"><a class="btn btn-ghost" href="https://buy.stripe.com/9B6bJ32Sn55d93Hdd36g804" rel="noopener">Get All Cities access</a></div>
+      </div>
     </div>
   </div>
+</div>
+  <p class="note">Monthly plans can be canceled any time. One-time purchases are paid once and give 3 months of access, with refreshed files as we update our data. Nothing renews automatically.</p>
 </div></section>
-
-<section class="alt" id="all-cities"><div class="wrap">
-  <p class="eyebrow">Every city we cover</p>
-  <h2>All Cities, billed monthly or as a 3-month pass.</h2>
-  <p class="intro">All Cities is for national groups, reporters, and researchers who want every city we cover, always current, plus alerts. Los Angeles and Austin now, more cities added as they launch. The monthly plan can be canceled any time. The 3-month pass is paid up front and saves about $50 compared with three months at the monthly price.</p>
-  <div class="price-grid">
-    <div class="card featured">
-      <span class="tag">Cancel any time</span>
-      <h3>All Cities monthly</h3>
-      <div class="price">$99 <small>a month</small></div>
-      <p class="period">Los Angeles and Austin now, more cities added as they launch. Always current, plus alerts</p>
-      <ul>
-        <li>Listing-level data for every city we cover, with links, registration status, and CSV download. Los Angeles and Austin now, more cities added as they launch</li>
-        <li>The file stays current for as long as the subscription is active</li>
-        <li>Email alerts when a new listing with no active City registration found appears, in every city we cover</li>
-        <li>New cities are included as we add them</li>
-        <li>Cancel any time</li>
-      </ul>
-      <a class="btn btn-primary" href="https://buy.stripe.com/00w4gBeB5gNV0xbc8Z6g803" rel="noopener">Start All Cities monthly</a>
-    </div>
-    <div class="card featured">
-      <span class="tag tag-save">Save about $50</span>
-      <h3>All Cities 3-month pass</h3>
-      <div class="price">$249 <small>paid up front</small></div>
-      <p class="period">Same access as monthly, for three months</p>
-      <ul>
-        <li>Everything in All Cities monthly, billed once for three months</li>
-        <li>Saves about $50 compared with three months at $99 a month</li>
-        <li>Los Angeles and Austin now, more cities added as they launch. Always current, plus alerts</li>
-        <li>Listing links, registration status, and CSV download</li>
-      </ul>
-      <a class="btn btn-primary" href="https://buy.stripe.com/9B6bJ32Sn55d93Hdd36g804" rel="noopener">Get the 3-month pass</a>
-    </div>
-  </div>
-</div></section>
+<!-- plans:end -->
 
 <section><div class="wrap">
   <div class="card contact-card" style="margin-top:0">
@@ -232,9 +249,9 @@
   <ul class="compare">
     <li>The free map shows ZIP and neighborhood counts, the share of checked listings with no active City registration found, and trends we can support with the data.</li>
     <li>It does not include addresses, listing links, host names, or building names.</li>
-    <li>A city unlock is the current listing file for one city, plus 30 days of updates.</li>
+    <li>Every plan can be paid monthly, or once for 3 months of access with no auto-renew: one ZIP code, one city, or every city we cover.</li>
     <li>ZIP alerts and City Watch email you when new listings appear in one ZIP or in every ZIP in one city.</li>
-    <li>All Cities is a subscription: every city we cover, always current, plus alerts. Los Angeles and Austin now, more cities added as they launch. Pay monthly, or buy a 3-month pass.</li>
+    <li>All Cities covers every city we cover, always current, plus alerts. Los Angeles and Austin now, more cities added as they launch. Pay monthly, or pay once for 3 months of access.</li>
   </ul>
   <p class="note">Payment is handled by Stripe. After you pay, your files or alerts confirmation are emailed to you automatically within a few minutes, from michael@shortstaydata.com. <a href="thanks.html">What happens next</a>.</p>
   <p class="note"><a href="la-map.html">See the free Los Angeles map &rarr;</a> · <a href="austin-map.html">See the free Austin map &rarr;</a></p>
@@ -256,6 +273,17 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){document.querySelectorAll('[data-plan-toggle]').forEach(function(w){
+  var sw=w.querySelector('.plan-switch'); if(!sw) return; var bs=[].slice.call(sw.querySelectorAll('[role=radio]'));
+  w.classList.add('js'); sw.hidden=false;
+  function sel(b,focus){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-checked',on?'true':'false');x.tabIndex=on?0:-1;});
+    w.setAttribute('data-plan',b.getAttribute('data-value')); if(focus) b.focus();}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){sel(b);});
+    b.addEventListener('keydown',function(e){var k=e.key,n=null;if(k==='ArrowRight'||k==='ArrowDown')n=bs[(i+1)%bs.length];else if(k==='ArrowLeft'||k==='ArrowUp')n=bs[(i-1+bs.length)%bs.length];if(n){e.preventDefault();sel(n,true);}});});
+  sel(/one-time|3-month|pass|access/.test(location.hash)?bs[1]:bs[0]);
+});})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4996022a4fdb411897345fcda2850cfd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
