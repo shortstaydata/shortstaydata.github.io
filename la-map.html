@@ -78,6 +78,8 @@
   <p class="eyebrow">The figures</p>
   <h2>By ZIP code</h2>
   <p class="intro">"No active City registration found" means the listing showed no City registration number, or showed a number that did not match an active City Home-Sharing record near the listing. Listings that state a hotel or other exemption, hotel-type properties, and numbers that match an active record only far from the listing are not counted. "30 nights or fewer" uses the listing's minimum stay as read on November 28, 2026 where available.</p>
+  <div class="table-wrap collapsed" data-noun="ZIPs" id="tw-zip">
+  <p class="swipe-hint" aria-hidden="true">Swipe for more columns &rarr;</p>
   <div class="scroll">
   <table class="t dense">
     <thead><tr><th>ZIP</th><th>Main neighborhoods</th><th class="num">Live listings checked</th><th class="num">No active City registration found</th><th class="num">Share</th><th class="num">Of those, open to 30 nights or fewer</th><th class="num">City active registrations</th></tr></thead>
@@ -203,14 +205,17 @@
 <tr data-zip="91205"><td>91205</td><td>Glassell Park</td><td class="num">1</td><td class="num">0</td><td class="num">n/a</td><td class="num">0</td><td class="num">0</td></tr>
 <tr data-zip="91330"><td>91330</td><td>Northridge</td><td class="num">1</td><td class="num">0</td><td class="num">n/a</td><td class="num">0</td><td class="num">0</td></tr>
     </tbody>
-  </table>
-  </div>
+  </table></div>
+  <div class="table-actions"><button type="button" class="btn btn-ghost table-toggle" aria-expanded="false" aria-controls="tw-zip"></button></div>
+</div>
   <p class="note">City active registration counts come from City of Los Angeles Home-Sharing public records pulled November 28, 2026, placed in ZIP codes by address. ZIP codes are drawn only where they fall inside City limits.</p>
 </div></section>
 
 <section class="alt"><div class="wrap">
   <p class="eyebrow">Neighborhoods</p>
   <h2>Top 25 neighborhoods by listings with no active City registration found.</h2>
+  <div class="table-wrap collapsed" data-noun="neighborhoods" id="tw-hood">
+  <p class="swipe-hint" aria-hidden="true">Swipe for more columns &rarr;</p>
   <div class="scroll">
   <table class="t dense">
     <thead><tr><th>Neighborhood</th><th class="num">Live listings checked</th><th class="num">No active City registration found</th><th class="num">Share</th><th class="num">Of those, open to 30 nights or fewer</th></tr></thead>
@@ -241,8 +246,9 @@
 <tr><td>Mar Vista</td><td class="num">263</td><td class="num">138</td><td class="num">52%</td><td class="num">104</td></tr>
 <tr><td>Westchester</td><td class="num">228</td><td class="num">130</td><td class="num">57%</td><td class="num">118</td></tr>
     </tbody>
-  </table>
-  </div>
+  </table></div>
+  <div class="table-actions"><button type="button" class="btn btn-ghost table-toggle" aria-expanded="false" aria-controls="tw-hood"></button></div>
+</div>
 </div></section>
 
 <section><div class="wrap">
@@ -288,7 +294,8 @@ var DATA = {"90001": {"area": "Florence", "live": 1, "noreg": 1, "le30": 0, "lt3
 function render(zip){
   var d = DATA[zip]; var el = document.getElementById('detail'); if(!d) return;
   document.querySelectorAll('.la-map .zip').forEach(function(p){ p.classList.toggle('is-on', p.getAttribute('data-zip')===zip); });
-  document.querySelectorAll('table.t tbody tr[data-zip]').forEach(function(r){ r.style.background = r.getAttribute('data-zip')===zip ? '#f3f8ff' : ''; });
+  document.querySelectorAll('table.t tbody tr[data-zip]').forEach(function(r){ r.classList.toggle('is-sel', r.getAttribute('data-zip')===zip); });
+  var selRow=document.querySelector('table.t tbody tr[data-zip="'+zip+'"]'); if(selRow && selRow.classList.contains('extra-row')){ setExpanded(selRow.closest('.table-wrap'),true); }
   var h = '<h3>ZIP '+zip+'</h3><p class="area">'+(d.area||'City of Los Angeles')+'</p><dl>'
     + '<dt>Live listings checked</dt><dd>'+d.live.toLocaleString()+'</dd>'
     + '<dt>No active City registration found</dt><dd>'+d.noreg.toLocaleString()+(d.live>=MIN?' ('+Math.round(100*d.noreg/d.live)+'%)':'')+'</dd>'
@@ -300,6 +307,32 @@ function render(zip){
 }
 document.querySelectorAll('.la-map .zip').forEach(function(n){ n.addEventListener('click', function(){ render(n.getAttribute('data-zip')); }); });
 document.querySelectorAll('table.t tbody tr[data-zip]').forEach(function(r){ r.style.cursor='pointer'; r.addEventListener('click', function(){ render(r.getAttribute('data-zip')); }); });
+</script>
+<script>
+var TOP_ROWS=10;
+function setExpanded(w,on){
+  w.classList.toggle('collapsed',!on);
+  var b=w.querySelector('.table-toggle'); b.setAttribute('aria-expanded',on?'true':'false');
+  var n=w.querySelectorAll('tbody tr').length;
+  b.textContent=on?'Show fewer':'See all '+w.getAttribute('data-noun')+' ('+n+')';
+  updateScrollState(w);
+}
+function updateScrollState(w){
+  var s=w.querySelector('.scroll'); var more=s.scrollWidth>s.clientWidth+2;
+  w.style.setProperty('--fade-top',s.offsetTop+'px'); w.style.setProperty('--fade-h',s.offsetHeight+'px');
+  w.classList.toggle('can-scroll',more);
+  w.classList.toggle('at-end',!more||s.scrollLeft+s.clientWidth>=s.scrollWidth-2);
+}
+document.querySelectorAll('.table-wrap').forEach(function(w){
+  var rows=w.querySelectorAll('tbody tr');
+  rows.forEach(function(r,i){ if(i>=TOP_ROWS) r.classList.add('extra-row'); });
+  var b=w.querySelector('.table-toggle');
+  if(rows.length<=TOP_ROWS){ b.parentNode.style.display='none'; w.classList.remove('collapsed'); }
+  else { b.addEventListener('click',function(){ var on=w.classList.contains('collapsed'); setExpanded(w,on); if(!on){ w.scrollIntoView({behavior:'smooth',block:'start'}); } }); setExpanded(w,false); }
+  w.querySelector('.scroll').addEventListener('scroll',function(){ updateScrollState(w); },{passive:true});
+  updateScrollState(w);
+});
+window.addEventListener('resize',function(){ document.querySelectorAll('.table-wrap').forEach(updateScrollState); });
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4996022a4fdb411897345fcda2850cfd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
