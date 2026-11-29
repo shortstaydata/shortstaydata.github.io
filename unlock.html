@@ -126,6 +126,105 @@
   </div>
 </div></section>
 
+<section id="whats-included"><div class="wrap">
+  <p class="eyebrow">What paid access includes</p>
+  <h2>The listing file, plus five extra checks.</h2>
+  <p class="intro">The paid Los Angeles file has one row per live listing we checked, with the listing link, ZIP code, neighborhood, council district, approximate location, minimum nights, and registration status. It also includes the checks below. They are screening signals built from public data. They are not findings about any person or property.</p>
+  <ul class="compare">
+    <li><strong>Registration numbers used on more than one listing.</strong> We flag when the number shown on a listing also appears on other live listings, and whether it is the same host or different hosts.</li>
+    <li><strong>Listings near rent-stabilized buildings.</strong> We check whether the listing's approximate location is within about 25 m of a likely rent-stabilized (RSO) property, using County Assessor records for buildings with 2 or more units built in 1978 or earlier. Locations are approximate, so this is a hint to look closer, not a determination. The file also includes the nearest distance, and counts of such parcels within about 50 m and 150 m.</li>
+    <li><strong>Listings likely over the 120-night limit (estimate).</strong> An estimate from the last year of reviews and the listing's minimum stay, for entire homes without a matched extended permit. It is an estimate, not a booking record.</li>
+    <li><strong>Expired or inactive registrations.</strong> Listings that show a number matching an expired or ended City record nearby, with no active match. Coverage of ended records is fullest in central Los Angeles ZIP codes.</li>
+    <li><strong>Hosts with many listings.</strong> How many live entire-home listings in the City each host account has, flagged at 10 or more. No host names are included.</li>
+  </ul>
+  <p class="note">Every column is explained in a Read me sheet inside the file, including how it was made and its limits. Because these are estimates and approximate matches, we word them as "no active City registration found" and "likely," never as a finding that a listing is illegal.</p>
+
+  <div id="sample" class="sample-block">
+    <h3>Sample row from the paid Los Angeles file (details blurred)</h3>
+    <p class="sample-note">Example values for illustration. Listing links and exact coordinates are hidden here. Paid files show the real values.</p>
+    <p class="swipe-hint sample-desktop-hint" aria-hidden="true">Scroll right for more columns &rarr;</p>
+    <div class="sample-scroll-wrap"><div class="sample-scroll">
+      <table class="t dense sample-table">
+        <thead><tr>
+          <th>ZIP</th><th>Neighborhood</th><th class="num">Council District</th><th class="num">Minimum nights</th>
+          <th>Registration status found</th><th>Registration number reused</th>
+          <th>Rent-stabilized parcel (likely) within ~25 m</th><th class="num">Nearest (m, approx)</th>
+          <th class="num">Likely RSO parcels within ~50 m</th><th class="num">Likely RSO parcels within ~150 m</th>
+          <th>Likely over 120 nights (estimate)</th><th>Expired or inactive record</th>
+          <th class="num">Host's live entire homes</th><th>Date checked</th>
+          <th>Listing URL</th><th>Approx latitude, longitude</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td>90026</td><td>Echo Park</td><td class="num">13</td><td class="num">30</td>
+            <td>No active City registration found</td><td>Yes, across different hosts</td>
+            <td>RSO parcel within ~25 m (approximate location)</td><td class="num">12</td>
+            <td class="num">3</td><td class="num">11</td>
+            <td>Likely (estimate)</td><td>No</td>
+            <td class="num">12</td><td>2026-11-28</td>
+            <td><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></td>
+            <td><span class="blur" aria-label="Coordinates hidden in sample">34.0XXXX, -118.2XXXX</span></td>
+          </tr>
+          <tr>
+            <td>90291</td><td>Venice</td><td class="num">11</td><td class="num">3</td>
+            <td>Number matched an active City registration near the listing</td><td>No</td>
+            <td>None within ~25 m</td><td class="num">86</td>
+            <td class="num">0</td><td class="num">4</td>
+            <td>Not flagged</td><td>No</td>
+            <td class="num">1</td><td>2026-11-28</td>
+            <td><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></td>
+            <td><span class="blur" aria-label="Coordinates hidden in sample">33.9XXXX, -118.4XXXX</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div></div>
+    <div class="sample-cards">
+      <article class="sample-card">
+        <p class="sample-card-label">Example 1 of 2</p>
+        <dl>
+          <div><dt>ZIP</dt><dd>90026</dd></div>
+          <div><dt>Neighborhood</dt><dd>Echo Park</dd></div>
+          <div><dt>Council District</dt><dd>13</dd></div>
+          <div><dt>Minimum nights</dt><dd>30</dd></div>
+          <div><dt>Registration status found</dt><dd>No active City registration found</dd></div>
+          <div><dt>Registration number reused</dt><dd>Yes, across different hosts</dd></div>
+          <div><dt>Rent-stabilized parcel (likely) within ~25 m</dt><dd>RSO parcel within ~25 m (approximate location)</dd></div>
+          <div><dt>Nearest (m, approx)</dt><dd>12</dd></div>
+          <div><dt>Likely RSO parcels within ~50 m</dt><dd>3</dd></div>
+          <div><dt>Likely RSO parcels within ~150 m</dt><dd>11</dd></div>
+          <div><dt>Likely over 120 nights (estimate)</dt><dd>Likely (estimate)</dd></div>
+          <div><dt>Expired or inactive record</dt><dd>No</dd></div>
+          <div><dt>Host's live entire homes</dt><dd>12</dd></div>
+          <div><dt>Date checked</dt><dd>2026-11-28</dd></div>
+          <div><dt>Listing URL</dt><dd><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></dd></div>
+          <div><dt>Approx latitude, longitude</dt><dd><span class="blur" aria-label="Coordinates hidden in sample">34.0XXXX, -118.2XXXX</span></dd></div>
+        </dl>
+      </article>
+      <article class="sample-card">
+        <p class="sample-card-label">Example 2 of 2</p>
+        <dl>
+          <div><dt>ZIP</dt><dd>90291</dd></div>
+          <div><dt>Neighborhood</dt><dd>Venice</dd></div>
+          <div><dt>Council District</dt><dd>11</dd></div>
+          <div><dt>Minimum nights</dt><dd>3</dd></div>
+          <div><dt>Registration status found</dt><dd>Number matched an active City registration near the listing</dd></div>
+          <div><dt>Registration number reused</dt><dd>No</dd></div>
+          <div><dt>Rent-stabilized parcel (likely) within ~25 m</dt><dd>None within ~25 m</dd></div>
+          <div><dt>Nearest (m, approx)</dt><dd>86</dd></div>
+          <div><dt>Likely RSO parcels within ~50 m</dt><dd>0</dd></div>
+          <div><dt>Likely RSO parcels within ~150 m</dt><dd>4</dd></div>
+          <div><dt>Likely over 120 nights (estimate)</dt><dd>Not flagged</dd></div>
+          <div><dt>Expired or inactive record</dt><dd>No</dd></div>
+          <div><dt>Host's live entire homes</dt><dd>1</dd></div>
+          <div><dt>Date checked</dt><dd>2026-11-28</dd></div>
+          <div><dt>Listing URL</dt><dd><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></dd></div>
+          <div><dt>Approx latitude, longitude</dt><dd><span class="blur" aria-label="Coordinates hidden in sample">33.9XXXX, -118.4XXXX</span></dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</div></section>
+
 <section class="alt"><div class="wrap">
   <p class="eyebrow">What you get</p>
   <h2>The free map stays limited on purpose.</h2>
