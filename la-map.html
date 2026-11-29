@@ -25,13 +25,18 @@
       <span class="mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.2 8 3l6 5.2V14H2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M5.6 10.4 7.3 12l3.2-3.4" fill="none" stroke="#8fb3ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       Short Stay Data
     </a>
-    <nav aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="sample-report.html">Example report</a></li><li><a href="la-map.html" aria-current="page">Los Angeles map</a></li><li><a href="unlock.html">Unlock and alerts</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <nav aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="sample-report.html">Example report</a></li><li><a href="la-map.html" aria-current="page">Los Angeles map</a></li><li><a href="austin-map.html">Austin map</a></li><li><a href="unlock.html">Unlock and alerts</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </div>
 </header>
 <main>
 
 <section class="page-hero"><div class="wrap">
   <p class="eyebrow">Los Angeles · Free map</p>
+  <div class="city-counter" aria-label="11,338 live listings with no active City registration found in Los Angeles">
+    <div class="cc-num"><span class="count-up" data-target="11338">11,338</span></div>
+    <p class="cc-label">live short-term rental listings in Los Angeles with no active City registration found</p>
+    <p class="cc-sub">Checked November 28, 2026. 58% of the 19,619 live listings we checked inside City limits.</p>
+  </div>
   <h1>Short-term rentals with no active City registration found, by ZIP code.</h1>
   <p class="lede">This free view covers live listings inside City of Los Angeles limits, rolled up to ZIP code and neighborhood. It does not include addresses, listing links, host names, or building names.</p>
   <p class="checked">Data checked: November 28, 2026 (listings and City registration records).</p>
@@ -376,6 +381,12 @@ window.addEventListener('resize',function(){ document.querySelectorAll('.table-w
     set(false);
   });
 })();
+</script>
+<script>
+(function(){document.querySelectorAll('.count-up').forEach(function(el){var t=parseInt(el.dataset.target,10)||0;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function run(){var d=2000,s=null;function g(ts){if(!s)s=ts;var p=Math.min((ts-s)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(t*e).toLocaleString();if(p<1)requestAnimationFrame(g);}el.textContent='0';requestAnimationFrame(g);}
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){o.disconnect();run();}});},{threshold:0.4});o.observe(el);}else run();});})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4996022a4fdb411897345fcda2850cfd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

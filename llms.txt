@@ -10,10 +10,11 @@ Contact: contact@shortstaydata.com · (323) 484-4358 · United States. Last upda
 - [How it works](https://shortstaydata.com/how-it-works.html): matching listings to public registration records; standards; building-level checks; FAQ.
 - [Example report](https://shortstaydata.com/sample-report.html): a fictional example of a building report.
 - [Los Angeles map](https://shortstaydata.com/la-map.html): free ZIP-level map of live Los Angeles short-term rental listings with no active City registration found. No addresses, listing links, hosts or buildings.
+- [Austin map](https://shortstaydata.com/austin-map.html): free ZIP-level map of live Austin, Texas short-term rental listings with no active City license found, with neighborhood and council district tables. No addresses, listing links, hosts or buildings.
 - [Unlock and alerts](https://shortstaydata.com/unlock.html): paid listing-level data and alerts.
 - [Terms of use](https://shortstaydata.com/terms.html)
 - [Contact](https://shortstaydata.com/contact.html): how to request a free one-listing sample or a quote. Pricing is quoted by city and scope.
 
 ## Sources
 
-Reports cite the relevant city's public registration records and the date they were checked.
+City of Los Angeles Home-Sharing public records; City of Austin "Short Term Rental Locations" open data (active licenses). Reports cite the relevant city's public registration records and the date they were checked.

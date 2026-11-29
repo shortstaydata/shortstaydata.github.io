@@ -130,3 +130,9 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 /* Paid-file includes list: first 5 visible, See all / Show less (JS adds .collapsed) */
 .file-includes.collapsed > li:nth-child(n+6){display:none}
 .file-includes-actions{margin-top:10px}
+
+/* City page headline counter */
+.city-counter{margin:6px 0 22px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--radius);background:#fff;max-width:780px}
+.city-counter .cc-num{font-size:clamp(46px,8vw,72px);font-weight:800;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.city-counter .cc-label{margin:8px 0 0;font-size:1.12rem;font-weight:650;color:var(--ink)}
+.city-counter .cc-sub{margin:6px 0 0;font-size:14.5px;color:var(--ink-2)}
