@@ -126,3 +126,7 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
   .sample-scroll-wrap,.sample-block > .swipe-hint{display:none}
   .sample-cards{display:block}
 }
+
+/* Paid-file includes list: first 5 visible, See all / Show less (JS adds .collapsed) */
+.file-includes.collapsed > li:nth-child(n+6){display:none}
+.file-includes-actions{margin-top:10px}
