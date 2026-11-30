@@ -108,6 +108,15 @@ footer a{color:var(--muted)}
 html:not(.js-nav) .nav .caret{display:none}
 @media (max-width:600px){.nav ul{gap:8px 12px}.nav .has-menu > .menu-link{padding:8px 14px;font-size:14.5px}.nav .submenu{left:0;min-width:180px}.nav .submenu a{font-size:15px;padding:10px 12px}}
 @media (max-width:380px){.nav ul{gap:6px 10px}.nav ul a{font-size:13.5px}.nav .has-menu > .menu-link{padding:7px 12px;font-size:14px}}
+/* expand-band (patch_donate.py) */
+.expand-band{background:#e8f0ff;padding:44px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.expand-band .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.expand-band-line{display:inline-block;margin:0 auto;max-width:22em;font-size:clamp(26px,4vw,40px);font-weight:750;letter-spacing:-.02em;line-height:1.2;color:var(--accent);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;cursor:pointer}
+.expand-band-line:hover,.expand-band-line:focus-visible{color:var(--accent-2);text-decoration-thickness:3px}
+.expand-band-line:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.expand-band-btn{margin-top:22px;padding:14px 28px;font-size:17px;font-weight:700;cursor:pointer}
+@media (max-width:600px){.expand-band{padding:28px 0}.expand-band-line{font-size:clamp(22px,7vw,28px);text-underline-offset:4px}.expand-band-btn{margin-top:16px;padding:12px 24px}}
+/* expand-band css end */
 
 /* Estimated revenue figures (patch_revenue.py) */
 .rev-figs{display:flex;flex-wrap:wrap;gap:14px 34px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
@@ -127,12 +136,3 @@ html:not(.js-nav) .nav .caret{display:none}
 .rev-table th.num,.rev-table td.num{text-align:right;font-variant-numeric:tabular-nums}
 .rev-table th{line-height:1.25;vertical-align:bottom}
 /* rev css end */
-/* expand-band (patch_donate.py) */
-.expand-band{background:#e8f0ff;padding:44px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.expand-band .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
-.expand-band-line{display:inline-block;margin:0 auto;max-width:22em;font-size:clamp(26px,4vw,40px);font-weight:750;letter-spacing:-.02em;line-height:1.2;color:var(--accent);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;cursor:pointer}
-.expand-band-line:hover,.expand-band-line:focus-visible{color:var(--accent-2);text-decoration-thickness:3px}
-.expand-band-line:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-.expand-band-btn{margin-top:22px;padding:14px 28px;font-size:17px;font-weight:700;cursor:pointer}
-@media (max-width:600px){.expand-band{padding:28px 0}.expand-band-line{font-size:clamp(22px,7vw,28px);text-underline-offset:4px}.expand-band-btn{margin-top:16px;padding:12px 24px}}
-/* expand-band css end */
