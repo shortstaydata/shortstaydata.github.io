@@ -141,6 +141,20 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 
 .city-counter .cc-star{display:inline-block;margin-left:.12em;font-size:clamp(16px,4vw,22px);font-weight:700;line-height:1;vertical-align:super;color:var(--ink);text-decoration:none}
 .city-counter .cc-star:hover,.city-counter .cc-star:focus{text-decoration:underline}
+
+/* City name above the headline number (the page-hero eyebrow). Normal case, title size. */
+.page-hero .city-hero-name{
+  text-transform:none;
+  letter-spacing:-.02em;
+  font-size:clamp(32px,7vw,50px);
+  font-weight:800;
+  line-height:1.12;
+  color:var(--ink);
+  margin:0 0 16px;
+  max-width:18em;
+  overflow-wrap:break-word;
+}
+
 .page-fn{margin:8px 0 28px;font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:72ch}
 
 
