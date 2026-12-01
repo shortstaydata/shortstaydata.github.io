@@ -133,9 +133,19 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 
 /* City page headline counter */
 .city-counter{margin:6px 0 22px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--radius);background:#fff;max-width:780px}
+
+.city-counter h1.cne-headline{font:inherit;margin:0;letter-spacing:normal;line-height:inherit;max-width:none}
+.city-counter h1.cne-headline .cc-num,
+.city-counter h1.cne-headline .cc-label{display:block}
+
 .city-counter .cc-num{font-size:clamp(46px,8vw,72px);font-weight:800;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .city-counter .cc-label{margin:8px 0 0;font-size:1.12rem;font-weight:650;color:var(--ink)}
 .city-counter .cc-sub{margin:6px 0 0;font-size:14.5px;color:var(--ink-2)}
+
+.city-counter .cc-unlock{margin:14px 0 0}
+.city-counter .cc-unlock .btn{text-align:center;box-sizing:border-box}
+@media (max-width:600px){.city-counter .cc-unlock .btn{display:block;width:100%}}
+
 .city-counter .cc-extra{margin:12px 0 0;font-size:16px;font-weight:600;color:var(--ink);line-height:1.45;max-width:62ch}
 .city-counter .cc-extra-note{margin:4px 0 0;font-size:14px;color:var(--ink-2);line-height:1.45;max-width:62ch}
 
