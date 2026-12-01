@@ -42,6 +42,9 @@ h3{font-size:19px;font-weight:650;margin-bottom:8px}
 .by-city-details .by-city-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .by-city-details[open] .by-city-toggle{margin-bottom:10px}
 .by-city:has(.by-city-details:not([open])){padding-bottom:22px}
+.hero .home-unlock{margin:18px 0 0;max-width:860px}
+.hero .home-unlock .btn{text-align:center;box-sizing:border-box}
+@media (max-width:600px){.hero .home-unlock .btn{display:block;width:100%}}
 /* hero counter css end */
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .alt{background:var(--bg-2)}
