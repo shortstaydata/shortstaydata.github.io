@@ -139,6 +139,11 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 .city-counter .cc-extra{margin:12px 0 0;font-size:16px;font-weight:600;color:var(--ink);line-height:1.45;max-width:62ch}
 .city-counter .cc-extra-note{margin:4px 0 0;font-size:14px;color:var(--ink-2);line-height:1.45;max-width:62ch}
 
+.city-counter .cc-star{display:inline-block;margin-left:.12em;font-size:clamp(16px,4vw,22px);font-weight:700;line-height:1;vertical-align:super;color:var(--ink);text-decoration:none}
+.city-counter .cc-star:hover,.city-counter .cc-star:focus{text-decoration:underline}
+.page-fn{margin:8px 0 28px;font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:72ch}
+
+
 /* Monthly | One-time pricing switch */
 .plan-switch{display:inline-flex;gap:4px;padding:4px;margin:6px 0 22px;border:1px solid var(--line);border-radius:999px;background:#f3f6fa}
 .plan-switch[hidden]{display:none}

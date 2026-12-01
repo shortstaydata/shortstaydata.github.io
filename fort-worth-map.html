@@ -100,9 +100,9 @@
   </div>
   <h1>Short-term rentals in a zone where the City doesn't allow them, by ZIP code.</h1>
   <p class="lede">This free view covers live listings inside official Full Purpose City of Fort Worth limits, rolled up to ZIP code and council district. It is a zoning finding, not a registration match. It does not include addresses, listing links, host names, or building names.</p>
-  <p class="checked">Data checked: November 29, 2026 (listings). Zoning: City of Fort Worth official zoning GIS, Short_Term_Rentals field, from mapit.fortworthtexas.gov. A public records request for the City's registration list is pending.</p>
+  <p class="checked">Zoning: City of Fort Worth official zoning GIS, Short_Term_Rentals field, from mapit.fortworthtexas.gov. A public records request for the City's registration list is pending.</p>
   <div class="scope"><p><strong>Scope.</strong> Inside Airbnb Fort Worth snapshots (November 2, 2026, plus listings only in the September 17, 2026 file) are the starting list, used under a CC BY 4.0 license. We then opened each listing's live Airbnb page on November 29, 2026 (2,563 listings). 2,329 were still live. Only listings inside official Full Purpose City of Fort Worth limits are included (Limited Purpose areas and neighboring cities are left out), and so are listings created after early November. Several ZIPs also cover areas outside the city; only the in-city part of each ZIP is drawn, and ZIP counts use in-city listings only. ZIP codes with fewer than 8 live listings open to under 30 nights are shown in gray.</p></div>
-  <p class="note method-note"><strong>How this count is made.</strong> The City requires a short-term rental registration for a dwelling offered for 1 to 29 nights (City Code Chapter 7, Article XIII). There is no official public registration list, and a public records request for that list is pending, so this map is <em>not</em> a registration match. Instead, we compare each live listing's approximate location with the City's official zoning GIS field <code>Short_Term_Rentals</code> (Allowed, Not Allowed, or Zoning Verification Required). A listing is counted here when it is open to stays under 30 nights, it is not a hotel-type property, its pin is in a district marked Not Allowed, and that pin is more than 150 m from any Allowed district. Listings within 150 m of an Allowed district (538 live under-30, not-hotel listings) are left out, because Airbnb pins are approximate and the listing may actually sit in an allowed district. Zoning Verification Required districts (almost all Planned Developments) and Allowed districts are not flagged. This is not a finding that any listing is illegal. A pin may still be wrong even beyond 150 m, or a later rezoning or planned-development condition may apply.</p>
+  <p class="note method-note">There is no official public registration list yet, so this map uses the City's zoning GIS. How we match listings to official records is explained on <a href="how-it-works.html">How it works</a>.</p>
 </div></section>
 
 <section style="padding-top:24px"><div class="wrap">
@@ -240,7 +240,7 @@
 <section class="alt" id="paid-details"><div class="wrap">
   <p class="eyebrow">Listing-level data</p>
   <h2>Get the Fort Worth listing file, or alerts.</h2>
-  <p class="intro">Get the full Fort Worth listing file once, or subscribe for ongoing alerts. The file covers the live listings we checked, including those in a zone where the City doesn't allow short-term rentals. It is not a finding that any listing is illegal, and it is not a registration match. The file includes:</p>
+  <p class="intro">Get the full Fort Worth listing file once, or subscribe for ongoing alerts. The file covers the live listings we checked, including those in a zone where the City doesn't allow short-term rentals. It is not a registration match. The file includes:</p>
   <ul class="compare file-includes" id="file-includes-fort-worth-map">
     <li>Listing link</li>
     <li>ZIP and council district</li>
@@ -343,7 +343,7 @@
       <!-- donate-foot:end -->
     </div>
     <div class="disc">
-      <p>Short Stay Data is an independent service. We are not affiliated with any government agency or booking platform, and we are not a law firm. Figures describe public information as of the dates shown and are not legal advice or legal determinations. A listing with no active City registration found may still be exempt, or registered under another name. We report what the records show. The city decides whether a rule was broken. <a href="terms.html">Terms of use</a></p>
+      <p>Short Stay Data is an independent service. We are not affiliated with any government agency or booking platform, and we are not a law firm. Figures describe public information as of the dates shown and are not legal advice or legal determinations. <a href="terms.html">Terms of use</a></p>
     </div>
   </div>
 </footer>
