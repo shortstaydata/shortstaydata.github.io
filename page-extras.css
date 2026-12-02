@@ -194,14 +194,22 @@ table.t.dense td.note-cell{white-space:normal;color:var(--muted);font-weight:500
 .launch-note{color:var(--ink-2);font-size:14.5px;font-weight:550;margin:4px 0 10px;line-height:1.45}
 
 /* cities.html hub (patch_nav.py) */
-.city-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin:6px 0 22px}
+.city-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.city-jump a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--accent);font-size:13.5px;font-weight:650;text-decoration:none;line-height:1.3}
+.city-jump a:hover,.city-jump a:focus-visible{background:#f1f5fb;color:var(--accent-2)}
+.city-jump-rule{display:inline-block;width:1px;height:22px;background:var(--line);margin:0 4px;align-self:center}
+.city-region{margin:0 0 36px;padding:0}
+.city-region:last-of-type{margin-bottom:22px}
+.city-region-country{margin-top:8px;padding-top:28px;border-top:1px solid var(--line)}
+.city-region-title{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--ink);margin:0 0 14px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.city-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin:6px 0 0}
 .city-card{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-left:5px solid var(--accent);transition:box-shadow .15s}
 .city-card:hover,.city-card:focus-visible{box-shadow:0 8px 24px rgba(15,27,45,.12)}
 .city-card h3{margin:0 0 6px}
 .city-card .city-num{font-size:clamp(40px,7vw,56px);font-weight:800;line-height:1.05;margin:4px 0 8px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .city-card p{color:var(--ink-2);margin:0 0 14px;font-size:15.5px}
 .city-card .city-go{margin-top:auto;color:var(--accent);font-weight:650}
-
+@media (max-width:600px){.city-region-title{font-size:20px}.city-jump{gap:6px}.city-jump a{padding:6px 10px;font-size:13px}}
 /* SEO answer block (patch_seo.py) */
 .answer{max-width:780px;margin:14px 0 6px;padding:14px 18px;border-left:4px solid var(--accent);background:#f6f9fe;border-radius:8px;color:var(--ink);font-size:16.5px;line-height:1.55}
 .answer-link{margin:0 0 4px;font-size:15.5px;font-weight:600}
