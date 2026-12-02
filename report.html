@@ -23,7 +23,7 @@
 <meta name="twitter:title" content="Report an Airbnb With No LA Registration Number | Short Stay Data">
 <meta name="twitter:description" content="Tell us about a listing that shows no City registration number, or find the City of Los Angeles channels for reporting short-term rentals.">
 <meta name="twitter:image" content="https://shortstaydata.com/og.png">
-<link rel="stylesheet" href="styles.css?v=rev28">
+<link rel="stylesheet" href="styles.css?v=rev29">
 <style>
 #report,#request{scroll-margin-top:80px}
 .pub-form input,.pub-form textarea,.pub-form button{scroll-margin-top:80px}
@@ -231,7 +231,7 @@ li.addEventListener('focusout',function(e){if(!li.contains(e.relatedTarget))set(
 document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});
 window.addEventListener('resize',function(){syncGroups();if(li.classList.contains('open'))fit();});
 sm.querySelectorAll('.menu-details').forEach(function(det){
-  det.addEventListener('click',function(e){if(desktop())e.preventDefault();});
+  det.addEventListener('click',function(e){if(desktop()&&e.target.closest&&e.target.closest('summary'))e.preventDefault();});
   det.addEventListener('toggle',function(){if(desktop()&&!det.open)det.open=true;});
 });
 });})();

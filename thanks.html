@@ -7,8 +7,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=rev28">
-<link rel="stylesheet" href="page-extras.css?v=rev28">
+<link rel="stylesheet" href="styles.css?v=rev29">
+<link rel="stylesheet" href="page-extras.css?v=rev29">
 
 <title>Thank you | Short Stay Data</title>
 <meta name="description" content="Your Short Stay Data order is confirmed. Your files are emailed automatically within a few minutes.">
@@ -77,7 +77,7 @@ li.addEventListener('focusout',function(e){if(!li.contains(e.relatedTarget))set(
 document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});
 window.addEventListener('resize',function(){syncGroups();if(li.classList.contains('open'))fit();});
 sm.querySelectorAll('.menu-details').forEach(function(det){
-  det.addEventListener('click',function(e){if(desktop())e.preventDefault();});
+  det.addEventListener('click',function(e){if(desktop()&&e.target.closest&&e.target.closest('summary'))e.preventDefault();});
   det.addEventListener('toggle',function(){if(desktop()&&!det.open)det.open=true;});
 });
 });})();

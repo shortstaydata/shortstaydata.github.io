@@ -23,7 +23,7 @@
 <meta name="twitter:title" content="Example Short-Term Rental Registration Report | Short Stay Data">
 <meta name="twitter:description" content="See a fictional example of a Short Stay Data report: a listing checked against public city registration records, with sources and dates.">
 <meta name="twitter:image" content="https://shortstaydata.com/og.png">
-<link rel="stylesheet" href="styles.css?v=rev28">
+<link rel="stylesheet" href="styles.css?v=rev29">
 </head>
 <body>
 <header class="top">
@@ -151,7 +151,7 @@ li.addEventListener('focusout',function(e){if(!li.contains(e.relatedTarget))set(
 document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});
 window.addEventListener('resize',function(){syncGroups();if(li.classList.contains('open'))fit();});
 sm.querySelectorAll('.menu-details').forEach(function(det){
-  det.addEventListener('click',function(e){if(desktop())e.preventDefault();});
+  det.addEventListener('click',function(e){if(desktop()&&e.target.closest&&e.target.closest('summary'))e.preventDefault();});
   det.addEventListener('toggle',function(){if(desktop()&&!det.open)det.open=true;});
 });
 });})();

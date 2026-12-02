@@ -7,8 +7,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=rev28">
-<link rel="stylesheet" href="page-extras.css?v=rev28">
+<link rel="stylesheet" href="styles.css?v=rev29">
+<link rel="stylesheet" href="page-extras.css?v=rev29">
 
 <title>Short-Term Rentals With No City Registration Found: City Maps</title>
 <meta name="description" content="Free ZIP maps for Los Angeles, Austin, Chicago, Nashville, New Orleans, Washington, DC, San Diego, Honolulu, Boston, New York City, Minneapolis, Santa Monica, Denver, Asheville, Portland, Seattle, Fort Worth, Clark County, City of Las Vegas, North Las Vegas, Toronto, Kauai County, Maui County, Santa Cruz County, Rhode Island and Cambridge. Counts of live listings with no active registration found.">
@@ -314,7 +314,7 @@ li.addEventListener('focusout',function(e){if(!li.contains(e.relatedTarget))set(
 document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});
 window.addEventListener('resize',function(){syncGroups();if(li.classList.contains('open'))fit();});
 sm.querySelectorAll('.menu-details').forEach(function(det){
-  det.addEventListener('click',function(e){if(desktop())e.preventDefault();});
+  det.addEventListener('click',function(e){if(desktop()&&e.target.closest&&e.target.closest('summary'))e.preventDefault();});
   det.addEventListener('toggle',function(){if(desktop()&&!det.open)det.open=true;});
 });
 });})();
