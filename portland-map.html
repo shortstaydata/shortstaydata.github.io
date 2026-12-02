@@ -7,8 +7,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=rev30">
-<link rel="stylesheet" href="page-extras.css?v=rev30">
+<link rel="stylesheet" href="styles.css?v=rev31">
+<link rel="stylesheet" href="page-extras.css?v=rev31">
 
 <title>Portland Short-Term Rentals With No Active City Permit Found, by ZIP | Short Stay Data</title>
 <meta name="description" content="Free ZIP-level map of live Portland short-term rental listings with no active City permit found. Counts, shares, neighborhoods and council districts only. No addresses, listing links, hosts or buildings.">
@@ -549,7 +549,7 @@ if(hover){li.addEventListener('mouseenter',function(){set(true);});li.addEventLi
 li.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);a.focus();}});
 li.addEventListener('focusout',function(e){var r=e.relatedTarget;if(r&&r.nodeType===1&&!li.contains(r))set(false);});
 document.addEventListener('click',function(e){if(!li.contains(e.target))set(false);});
-var wasDesk=desktop();window.addEventListener('resize',function(){var d=desktop();if(d!==wasDesk){wasDesk=d;syncGroups();}if(li.classList.contains('open'))fit();});
+var wasDesk=desktop();window.addEventListener('resize',function(){var d=desktop();if(d!==wasDesk){wasDesk=d;syncGroups();}if(li.classList.contains('open'))fit();});window.addEventListener('pageshow',function(e){if(e.persisted){set(false);syncGroups();sm.style.left='';}});
 sm.querySelectorAll('.menu-details').forEach(function(det){
   det.addEventListener('click',function(e){if(desktop()&&e.target.closest&&e.target.closest('summary'))e.preventDefault();});
   det.addEventListener('toggle',function(){if(desktop()&&!det.open)det.open=true;});
