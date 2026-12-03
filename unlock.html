@@ -156,7 +156,7 @@
     <li><strong>Registration numbers used on more than one listing.</strong> We flag when the number shown on a listing also appears on other live listings, and whether it is the same host or different hosts.</li>
     <li><strong>Listings near rent-stabilized buildings.</strong> We check whether the listing's approximate location is within about 25 m of a likely rent-stabilized (RSO) property, using County Assessor records for buildings with 2 or more units built in 1978 or earlier. Locations are approximate, so this is a hint to look closer, not a determination. The file also includes the nearest distance, and counts of such parcels within about 50 m and 150 m.</li>
     <li><strong>Listings likely over the 120-night limit (estimate).</strong> An estimate from the last year of reviews and the listing's minimum stay, for entire homes without a matched extended permit. It is an estimate, not a booking record.</li>
-    <li><strong>Expired or inactive registrations.</strong> Listings that show a number matching an expired or ended City record nearby, with no active match. Coverage of ended records is fullest in central Los Angeles ZIP codes.</li>
+    <li><strong>Expired or ended registrations.</strong> Listings that show a number matching an expired or ended City record nearby, with no active match. Coverage of ended records is fullest in central Los Angeles ZIP codes.</li>
     <li><strong>Hosts with many listings.</strong> How many live entire-home listings in the City each host account has, flagged at 10 or more. No host names are included.</li>
   </ul>
   <p class="note">The paid Austin file has the same core columns, with license status and license type, plus four Austin checks: license numbers used on more than one listing, numbers not on the City's active list, matched licenses listed far from the listing, and hosts with many listings. <a href="austin-map.html#paid-details">Austin details &rarr;</a></p>
@@ -168,7 +168,7 @@
   <p class="note">The paid Fort Worth file has the same core columns, with registration status and the registration number shown, plus checks: Active registrations within 150 m and the distance to the nearest one, the one-to-one registration assignment behind the map counts, numbers shown on more than one listing, numbers not on the City's active list, matched registrations listed far from the listing, hosts with many listings, and the City zoning status at the listing's approximate location. The scan uses the City of Fort Worth short-term rental registration list (Active), provided by the City on December 1, 2026. <a href="fort-worth-map.html#paid-details">Fort Worth details &rarr;</a></p>
   <p class="note">The paid Clark County file has the same core columns, with registration status and the license or registration number shown, plus checks: active registrations within 150 m and the distance to the nearest one, the one-to-one registration assignment behind the map counts, numbers used on more than one listing, numbers not on the official active lists, matched registrations listed far from the listing, and hosts with many listings. The file covers Las Vegas, Henderson, North Las Vegas, and unincorporated Clark County. Boulder City and Mesquite are not included. <a href="clark-county-map.html#paid-details">Clark County details &rarr;</a></p>
   <p class="note">The paid Toronto file has the same core columns, with ward and neighbourhood instead of ZIP, registration status, and the City of Toronto short-term rental registration number shown, plus the same extra checks. City rules require a registration under Municipal Code Chapter 547 for stays of less than 28 consecutive days. <a href="toronto-map.html#paid-details">Toronto details &rarr;</a></p>
-  <p class="note">Every column is explained in a Read me sheet inside the file, including how it was made and its limits. Because these are estimates and approximate matches, we word them as "no active City registration found" and "likely," never as a finding that a listing is illegal.</p>
+  <p class="note">Every column is explained in a Read me sheet inside the file, including how it was made and its limits. Because these are estimates and approximate matches, we word them as "no active City registration found" and "likely," never as a finding about a listing.</p>
 
   <div id="sample" class="sample-block">
     <h3>Sample row from the paid Los Angeles file (details blurred)</h3>
@@ -181,7 +181,7 @@
           <th>Registration status found</th><th>Registration number reused</th>
           <th>Rent-stabilized parcel (likely) within ~25 m</th><th class="num">Nearest (m, approx)</th>
           <th class="num">Likely RSO parcels within ~50 m</th><th class="num">Likely RSO parcels within ~150 m</th>
-          <th>Likely over 120 nights (estimate)</th><th>Expired or inactive record</th>
+          <th>Likely over 120 nights (estimate)</th><th>Expired or ended record</th>
           <th class="num">Host's live entire homes</th><th>Date checked</th>
           <th>Listing URL</th><th>Approx latitude, longitude</th>
         </tr></thead>
@@ -224,7 +224,7 @@
           <div><dt>Likely RSO parcels within ~50 m</dt><dd>3</dd></div>
           <div><dt>Likely RSO parcels within ~150 m</dt><dd>11</dd></div>
           <div><dt>Likely over 120 nights (estimate)</dt><dd>Likely (estimate)</dd></div>
-          <div><dt>Expired or inactive record</dt><dd>No</dd></div>
+          <div><dt>Expired or ended record</dt><dd>No</dd></div>
           <div><dt>Host's live entire homes</dt><dd>12</dd></div>
           <div><dt>Date checked</dt><dd>2026-11-28</dd></div>
           <div><dt>Listing URL</dt><dd><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></dd></div>
@@ -245,7 +245,7 @@
           <div><dt>Likely RSO parcels within ~50 m</dt><dd>0</dd></div>
           <div><dt>Likely RSO parcels within ~150 m</dt><dd>4</dd></div>
           <div><dt>Likely over 120 nights (estimate)</dt><dd>Not flagged</dd></div>
-          <div><dt>Expired or inactive record</dt><dd>No</dd></div>
+          <div><dt>Expired or ended record</dt><dd>No</dd></div>
           <div><dt>Host's live entire homes</dt><dd>1</dd></div>
           <div><dt>Date checked</dt><dd>2026-11-28</dd></div>
           <div><dt>Listing URL</dt><dd><span class="blur" aria-label="Listing link hidden in sample">https://www.airbnb.com/rooms/XXXXXXXXXXXXXXXX</span></dd></div>
