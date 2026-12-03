@@ -23,7 +23,7 @@
  "@context": "https://schema.org",
  "@type": "Dataset",
  "name": "Nashville, Tennessee short-term rental listings with no active City permit found, by ZIP code",
- "description": "ZIP-level counts of live listings open to stays under 30 nights with no active City permit found in Nashville, Tennessee: 1,494 of 9,622 live listings checked inside Metro Nashville (not the satellite cities), checked November 28 and 29, 2026. Counts only; no addresses, listing links, hosts or buildings. Not a finding that any listing is illegal.",
+ "description": "ZIP-level counts of live listings open to stays under 30 nights with no active City permit found in Nashville, Tennessee: 1,494 of 9,622 live listings checked inside Metro Nashville (not the satellite cities), checked November 28 and 29, 2026. Counts only; no addresses, listing links, hosts or buildings. Not a finding about any listing.",
  "url": "https://shortstaydata.com/nashville-map.html",
  "creator": {
   "@type": "Organization",
@@ -91,7 +91,7 @@
   <p class="eyebrow city-hero-name">Nashville</p>
   <div class="city-counter" aria-label="1,494 live listings with no active City permit found in Nashville">
     <h1 class="cne-headline">
-    <span class="cc-num"><span class="count-up" data-target="1494">1,494</span></span>
+    <span class="cc-num"><span class="count-up" data-target="1494">1,494</span><a class="cc-star" href="#exemption-note" aria-label="See exemption note">*</a></span>
     <span class="cc-label">live short-term rental listings in Nashville with no active City permit found</span>
     </h1>
     <p class="cc-sub">Open to stays under 30 nights, checked November 28 and 29, 2026. 18% of the 8,218 live listings open to stays that short.</p>
@@ -252,7 +252,7 @@
   <ul class="compare">
     <li>We check live short-term rental listings and record whether we found an issued, matching Metro Nashville short-term rental permit.</li>
     <li>We say "no active City permit found." We do not decide whether a rule was broken.</li>
-    <li>Nashville's short-term rental permits cover stays of fewer than 30 nights, so listings that require 30 nights or more are left out of the count.</li>
+    <li>Nashville's short-term rental permits cover stays of fewer than 30 nights, so listings that require 30 nights or more are left out of the count. Metro Code 5.12.010 defines transient occupancy as less than 30 days, which is why a 30-night minimum is outside the STRP definition.</li>
     <li>Most Nashville listings do not show a permit number, so we also match by location: each issued permit can clear one nearby listing, and only once. Map locations are approximate, so a permit may clear a neighbor of the listing it belongs to. The count can be off in either direction.</li>
     <li>A live listing page does not prove bookings.</li>
   </ul>
@@ -355,6 +355,21 @@
   <p class="note">After you pay, your Nashville files (or your alerts confirmation) are emailed to you automatically within a few minutes. If nothing arrives after 10 minutes, check your spam folder, then email contact@shortstaydata.com.</p>
 </div></section>
 
+
+<section id="sources"><div class="wrap">
+  <p class="eyebrow">Sources</p>
+  <h2>Where these figures come from.</h2>
+  <ul class="compare">
+    <li>Metro Nashville Residential Short Term Rental Permits (ArcGIS): <a href="https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Residential_Short_Term_Rental_Permits_view/FeatureServer/0">https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Residential_Short_Term_Rental_Permits_view/FeatureServer/0</a></li>
+    <li>Permit list: Metro Nashville Residential Short Term Rental Permits, issued permits, pulled November 28, 2026.</li>
+    <li>Inside Airbnb listing snapshots (CC BY 4.0): <a href="https://insideairbnb.com/">https://insideairbnb.com/</a></li>
+    <li>Live Airbnb listing pages, opened on the check dates shown above.</li>
+    <li>Rule text: BL2014-909 (Metro Code 17.04.060) and 5.12.010; 6.28.030: <a href="https://legisarchive.nashville.gov/mc/ordinances/term_2011_2015/bl2014_909.htm">BL2014-909</a>, <a href="https://www.nashville.gov/departments/finance/division-accounts/collections/pay-short-term-rental-property-occupancy-tax">Metro Finance STRP tax page (5.12.010)</a>, <a href="https://www.nashville.gov/sites/default/files/2022-03/Substitute-BL2020-187.pdf?ct=1648481615">BL2020-187 (6.28.030)</a></li>
+  </ul>
+</div></section>
+<div class="wrap">
+    <p class="page-fn" id="exemption-note">*Includes 153 listings at Club Wyndham Nashville; Metro's STRP code has no timeshare exclusion, but owners of timeshare intervals may be treated differently. An STRP is a unit advertised for transient occupancy, and Metro Code 5.12.010 defines transient as less than 30 days, so listings with a 30-night minimum are not counted. Rule: An STRP is a dwelling "used and/or advertised for rent for transient occupancy by guests as those terms are defined in Section 5.12.010" (BL2014-909, 17.04.060). 5.12.010 defines transient as occupancy "for a period of less than thirty days," so listings with a 30-night minimum are not counted. (<a href="https://legisarchive.nashville.gov/mc/ordinances/term_2011_2015/bl2014_909.htm">BL2014-909</a>, <a href="https://www.nashville.gov/departments/finance/division-accounts/collections/pay-short-term-rental-property-occupancy-tax">Metro Finance STRP tax page (5.12.010)</a>, <a href="https://www.nashville.gov/sites/default/files/2022-03/Substitute-BL2020-187.pdf?ct=1648481615">BL2020-187 (6.28.030)</a>). Method range, excluding exemption claims: strict 576, one-to-one 1,494, broad 5,883. 996 licenses were unused after matching. <a href="how-it-works.html#method-ranges">What these mean</a>.</p>
+</div>
 </main>
 <footer>
   <div class="wrap f">
