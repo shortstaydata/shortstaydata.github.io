@@ -23,7 +23,7 @@
  "@context": "https://schema.org",
  "@type": "Dataset",
  "name": "Denver, Colorado short-term rental listings with no active City license found, by ZIP code",
- "description": "ZIP-level counts of live listings open to stays under 30 nights with no active City license found in Denver, Colorado: 1,525 of 4,897 live listings checked inside City limits, checked November 29, 2026. Counts only; no addresses, listing links, hosts or buildings. Not a finding that any listing is illegal.",
+ "description": "ZIP-level counts of live listings open to stays under 30 nights with no active City license found in Denver, Colorado: 1,525 of 4,897 live listings checked inside City limits, checked November 29, 2026. Counts only; no addresses, listing links, hosts or buildings. Not a finding about any listing.",
  "url": "https://shortstaydata.com/denver-map.html",
  "creator": {
   "@type": "Organization",
@@ -91,7 +91,7 @@
   <p class="eyebrow city-hero-name">Denver</p>
   <div class="city-counter" aria-label="1,525 live listings with no active City license found in Denver">
     <h1 class="cne-headline">
-    <span class="cc-num"><span class="count-up" data-target="1525">1,525</span></span>
+    <span class="cc-num"><span class="count-up" data-target="1525">1,525</span><a class="cc-star" href="#exemption-note" aria-label="See exemption note">*</a></span>
     <span class="cc-label">live short-term rental listings in Denver with no active City license found</span>
     </h1>
     <p class="cc-sub">Open to stays under 30 nights, checked November 29, 2026. 41% of the 3,733 live listings open to stays that short.</p>
@@ -428,6 +428,20 @@
   <p class="note">After you pay, your Denver files (or your alerts confirmation) are emailed to you automatically within a few minutes. If nothing arrives after 10 minutes, check your spam folder, then email contact@shortstaydata.com.</p>
 </div></section>
 
+
+<section id="sources"><div class="wrap">
+  <p class="eyebrow">Sources</p>
+  <h2>Where these figures come from.</h2>
+  <ul class="compare">
+    <li>City and County of Denver short-term rental licenses (ArcGIS): <a href="https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_short_term_rental_licenses_active_or_pending_renewal/FeatureServer/54">https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_short_term_rental_licenses_active_or_pending_renewal/FeatureServer/54</a></li>
+    <li>License list: City and County of Denver short-term rental licenses (License Issued - Active and About to Expire), pulled November 29, 2026.</li>
+    <li>Inside Airbnb listing snapshots (CC BY 4.0): <a href="https://insideairbnb.com/">https://insideairbnb.com/</a></li>
+    <li>Live Airbnb listing pages, opened on the check dates shown above.</li>
+  </ul>
+</div></section>
+<div class="wrap">
+    <p class="page-fn" id="exemption-note">*Method range, excluding exemption claims: strict 643, one-to-one 1,525, broad 1,704. 185 licenses were unused after matching. <a href="how-it-works.html#method-ranges">What these mean</a>.</p>
+</div>
 </main>
 <footer>
   <div class="wrap f">
