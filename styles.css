@@ -162,3 +162,10 @@ html:not(.js-nav) .nav .caret{display:none}
 .rev-table th.num,.rev-table td.num{text-align:right;font-variant-numeric:tabular-nums}
 .rev-table th{line-height:1.25;vertical-align:bottom}
 /* rev css end */
+/* expand-band (patch_donate.py) */
+.expand-band{background:#e8f0ff;padding:44px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.expand-band .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.expand-band h2{margin:0 auto;max-width:22em;text-align:center;color:var(--ink)}
+.expand-band-btn{margin-top:22px;padding:14px 28px;font-size:17px;font-weight:700}
+@media (max-width:600px){.expand-band{padding:28px 0}.expand-band-btn{margin-top:16px;padding:12px 24px}}
+/* expand-band css end */
