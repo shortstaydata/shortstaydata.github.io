@@ -86,7 +86,7 @@
 <style>details.more-cities{margin-top:16px}summary.more-cities-toggle{list-style:none;display:inline-block;color:var(--brand,#1d5fd6);font-weight:600;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}summary.more-cities-toggle::-webkit-details-marker{display:none}details.more-cities[open] summary.more-cities-toggle{margin-bottom:18px}</style>
 <style>
 /* mockup: tracked outcomes spotlight banner */
-.impact{margin:0;padding:8px 0 0}
+.impact{margin:0;padding:44px 0;background:#f5f7fa}
 .impact-strip{position:relative;overflow:hidden;max-width:920px;border-radius:16px;padding:18px 24px 20px;color:#fff;background:radial-gradient(120% 140% at 0% 0%,rgba(248,113,113,.38) 0%,rgba(248,113,113,0) 55%),linear-gradient(135deg,#991b1b 0%,#7f1d1d 45%,#450a0a 100%);border-top:1px solid rgba(254,202,202,.55);box-shadow:0 14px 34px -16px rgba(69,10,10,.65),inset 0 1px 0 rgba(255,255,255,.12)}
 .impact-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:5px 12px 5px 10px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(254,202,202,.45);font-size:12.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#fff}
 .impact-dot{width:8px;height:8px;border-radius:50%;background:#fca5a5;box-shadow:0 0 0 3px rgba(252,165,165,.28)}
@@ -97,7 +97,8 @@
 .impact-label a{color:#fecaca;text-decoration:none;margin-left:1px}
 .impact-rev{margin:8px 0 0;font-size:14.5px;font-weight:500;color:#fecaca;line-height:1.35}
 .impact-rev strong{color:#fff;font-weight:800}
-@media (max-width:600px){.impact-strip{padding:18px 14px 14px;border-radius:14px}.impact-grid{grid-template-columns:1fr;gap:10px}.impact-item{padding:14px 14px;gap:14px}.impact-num{font-size:52px;min-width:62px}.impact-label{font-size:16px}}
+.impact .impact-strip{max-width:none}
+@media (max-width:600px){.impact{padding:32px 0}.impact-strip{padding:18px 14px 14px;border-radius:14px}.impact-grid{grid-template-columns:1fr;gap:10px}.impact-item{padding:14px 14px;gap:14px}.impact-num{font-size:52px;min-width:62px}.impact-label{font-size:16px}}
 </style>
 </head>
 <body>
@@ -124,15 +125,6 @@
     <p class="rev-impact">This activity affects hotel revenue, tax revenue and housing supply.</p>
     <p class="rev-disc">Estimates based on public listing prices and estimated booked nights. Not a statement about any individual listing, host or building. Airbnb's figure is its 15.5% service fee on that booking revenue. <a href="how-it-works.html#revenue-estimates">How we estimate</a></p>
     <!-- rev:end -->
-<section class="impact" aria-label="Tracked outcomes">
-  <div class="impact-strip">
-    <p class="impact-badge"><span class="impact-dot" aria-hidden="true"></span>Tracked outcomes</p>
-    <div class="impact-grid">
-      <div class="impact-item"><div class="impact-num"><span class="count-up" data-target="8">8</span></div><div class="impact-text"><p class="impact-label">Listings removed after reports to city authorities<a href="#impact-note" aria-label="See outcomes note">*</a></p><p class="impact-rev"><strong>About $210,000</strong> a year in potential revenue removed from Airbnb</p></div></div>
-      <div class="impact-item"><div class="impact-num"><span class="count-up" data-target="10">10</span></div><div class="impact-text"><p class="impact-label">Listings forced into compliance<a href="#impact-note" aria-label="See outcomes note">*</a></p></div></div>
-    </div>
-  </div>
-</section>
   <p class="home-unlock"><a class="btn btn-primary" href="unlock.html#all-cities-card">Unlock the full listing list</a></p>
   <p class="lede">We match live Airbnb listings against public city records, for hotel groups, unions, associations, researchers, city stakeholders, and building owners.</p>
   <div class="ctas"><a class="btn btn-primary" href="mailto:contact@shortstaydata.com?subject=Free%20one-listing%20sample">Request a free one-listing sample</a><a class="btn btn-ghost" href="sample-report.html">See an example report</a></div>
@@ -143,6 +135,16 @@
     <summary class="by-city-toggle">See counts by city</summary>
     <p class="by-city-line"><a href="la-map.html">Los Angeles: 169</a> · <a href="austin-map.html">Austin: 3,091</a> · <a href="chicago-map.html">Chicago: 524</a> · <a href="nashville-map.html">Nashville: 1,472</a> · <a href="new-orleans-map.html">New Orleans: 44</a> · <a href="washington-dc-map.html">Washington, DC: 1,342</a> · <a href="san-diego-map.html">San Diego: 4</a> · <a href="honolulu-map.html">Honolulu: 3,354</a> · <a href="boston-map.html">Boston: 112</a> · <a href="nyc-map.html">New York City: 40</a> · <a href="minneapolis-map.html">Minneapolis: 313</a> · <a href="santa-monica-map.html">Santa Monica: 707</a> · <a href="denver-map.html">Denver: 130</a> · <a href="asheville-map.html">Asheville: 690</a> · <a href="portland-map.html">Portland: 241</a> · <a href="seattle-map.html">Seattle: 808</a> · <a href="fort-worth-map.html">Fort Worth: 1,600</a> · <a href="clark-county-map.html">Clark County: 7,407</a> · <a href="las-vegas-map.html">City of Las Vegas: 1,294</a> (included in Clark County) · <a href="north-las-vegas-map.html">North Las Vegas: 468</a> (included in Clark County) · <a href="toronto-map.html">Toronto: 45</a> · <a href="kauai-map.html">Kauai County: 82</a> · <a href="maui-map.html">Maui County: 450</a> · <a href="santa-cruz-county-map.html">Santa Cruz County: 253</a> · <a href="rhode-island-map.html">Rhode Island: 1,929</a> · <a href="cambridge-map.html">Cambridge: 374</a> · <a href="fort-lauderdale-map.html">Fort Lauderdale: 2,211</a> · <a href="philadelphia-map.html">Philadelphia: 1,178</a> · <a href="big-bear-lake-map.html">Big Bear Lake: 37</a> · checked November 28, 29, 30 and December 1, 2026</p>
   </details>
+</div></section>
+
+<section class="impact" aria-label="Tracked outcomes"><div class="wrap">
+  <div class="impact-strip">
+    <p class="impact-badge"><span class="impact-dot" aria-hidden="true"></span>Tracked outcomes</p>
+    <div class="impact-grid">
+      <div class="impact-item"><div class="impact-num"><span class="count-up" data-target="8">8</span></div><div class="impact-text"><p class="impact-label">Listings removed after reports to city authorities<a href="#impact-note" aria-label="See outcomes note">*</a></p><p class="impact-rev"><strong>About $210,000</strong> a year in potential revenue removed from Airbnb</p></div></div>
+      <div class="impact-item"><div class="impact-num"><span class="count-up" data-target="10">10</span></div><div class="impact-text"><p class="impact-label">Listings forced into compliance<a href="#impact-note" aria-label="See outcomes note">*</a></p></div></div>
+    </div>
+  </div>
 </div></section>
 
 <section class="expand-band"><div class="wrap">
@@ -276,8 +278,8 @@ if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es)
 <script>/* count-up: tracked outcomes */
 (function(){document.querySelectorAll('.count-up').forEach(function(el){var t=parseInt(el.dataset.target,10)||0;
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-function run(){var d=2000,s=null;function g(ts){if(!s)s=ts;var p=Math.min((ts-s)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(t*e).toLocaleString();if(p<1)requestAnimationFrame(g);}el.textContent='0';requestAnimationFrame(g);}
-if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){o.disconnect();run();}});},{threshold:0.4});o.observe(el);}else run();});})();
+function run(){var d=600,s=null;function g(ts){if(!s)s=ts;var p=Math.min((ts-s)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(t*e).toLocaleString();if(p<1)requestAnimationFrame(g);}el.textContent='0';requestAnimationFrame(g);}
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){o.disconnect();run();}});},{threshold:0.25});o.observe(el);}else run();});})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c193732a93e34bb2907e84b53a51b95c"}'></script><!-- End Cloudflare Web Analytics -->
 <script>/* city-nav */
